@@ -1,10 +1,10 @@
 import Link from "next/link";
 import LabDesk from "@/components/LabDesk";
-import ProductCard, { IdeaCard } from "@/components/ProductCard";
+import ProductGrid from "@/components/ProductGrid";
 import { CtaBand } from "@/components/SiteChrome";
-import { principles, products } from "@/lib/site";
+import { principles } from "@/lib/site";
 import { ArrowRight } from "@/components/Icons";
-import { Redacted, Scribble } from "@/components/Desk";
+import { Scribble } from "@/components/Desk";
 import LogoMark from "@/components/LogoMark";
 
 export default function Home() {
@@ -18,13 +18,7 @@ export default function Home() {
             <h2>Things we&apos;ve shipped</h2>
             <Scribble>all free. pick one up</Scribble>
           </div>
-          <div className="grid3">
-            {products.map((p) => (
-              <ProductCard key={p.slug} p={p} />
-            ))}
-            <Redacted still />
-            <IdeaCard />
-          </div>
+          <ProductGrid />
         </section>
 
         <section id="about">

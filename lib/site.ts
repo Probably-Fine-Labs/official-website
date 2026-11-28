@@ -23,6 +23,8 @@ export const site = {
     "FileDrop",
     "Web Scanner",
     "Jotr",
+    "CardEye",
+    "credit card due date tracker",
     "quick notes for Windows",
     "Windows diagnostics",
     "file transfer without account",
@@ -225,6 +227,51 @@ export const products: Product[] = [
       },
     ],
     links: [],
+  },
+  {
+    slug: "cardeye",
+    name: "CardEye",
+    logo: "/products/cardeye.svg",
+    tagline: "Every card. Every due date.",
+    summary:
+      "One calm place for your credit cards, EMIs and subscriptions. Reads your banks' alert emails, keeps balances and due dates current, and reminds you before you pay.",
+    platforms: ["Android"],
+    status: "early alpha",
+    stage: "alpha",
+    url: "https://cardeye.pflabs.in",
+    cta: { label: "Join the alpha", href: "https://cardeye.pflabs.in/#alpha" },
+    highlights: [
+      "Due dates & paid bills",
+      "Spend insights",
+      "Encrypted, no account",
+    ],
+    features: [
+      {
+        title: "Updates itself from Gmail",
+        body: "Connect Gmail once, read-only. CardEye reads only your banks' card-alert emails and keeps balances current, on your phone.",
+      },
+      {
+        title: "Never miss a due date",
+        body: "Reminders before every card bill, EMI and subscription renewal. Amounts stay off the lock screen unless you choose.",
+      },
+      {
+        title: "Know which bills are paid",
+        body: "Each cycle's bill is marked paid from payment emails or with one tap. Part payments count, and reminders stop once paid.",
+      },
+      {
+        title: "See where it goes",
+        body: "Spending by category and by card for any month or billing cycle, and what's left from salary after bills, EMIs and subscriptions.",
+      },
+      {
+        title: "Private by design",
+        body: "No account, no servers, no tracking. Encrypted on your phone with AES-256, behind an MPIN or fingerprint. Never asks for bank logins.",
+      },
+      {
+        title: "Backed up, still private",
+        body: "Encrypted backups to Android backup or your own Google Drive, locked with a password only you know.",
+      },
+    ],
+    links: [{ label: "Product site", href: "https://cardeye.pflabs.in" }],
   },
 ];
 

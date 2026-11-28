@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { PageBoard, Redacted, Scribble } from "@/components/Desk";
+import { PageBoard, Scribble } from "@/components/Desk";
 import JsonLd, { productListLd } from "@/components/JsonLd";
 import ShuffledTiles from "@/components/ShuffledTiles";
-import ProductCard, { IdeaCard } from "@/components/ProductCard";
+import ProductGrid from "@/components/ProductGrid";
 import { CtaBand } from "@/components/SiteChrome";
 import { pageMeta } from "@/lib/seo";
 import { products } from "@/lib/site";
@@ -35,13 +35,7 @@ export default function Products() {
           <h2>Everything, in one place</h2>
           <Scribble>one of these is a secret</Scribble>
         </div>
-        <div className="grid3">
-          {products.map((p) => (
-            <ProductCard key={p.slug} p={p} />
-          ))}
-          <Redacted still />
-          <IdeaCard />
-        </div>
+        <ProductGrid />
       </section>
       <CtaBand />
     </div>

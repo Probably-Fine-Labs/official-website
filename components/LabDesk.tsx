@@ -87,7 +87,8 @@ export default function LabDesk() {
         {[...new Set(products.map((p) => p.stage).filter(Boolean))].map(
           (stage) => (
             <span key={stage}>
-              <b>{products.filter((p) => p.stage === stage).length}</b> {stage}
+              <b>{products.filter((p) => p.stage === stage).length}</b>{" "}
+              {stage === "coming soon" ? stage : `in ${stage}`}
             </span>
           ),
         )}

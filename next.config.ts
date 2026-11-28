@@ -9,16 +9,11 @@ const nextConfig: NextConfig = {
   // Renamed products keep their old URLs working (and pass ranking on).
   redirects() {
     return [
-      // CardTrack → CardEye was retired from the catalogue; old links land on the list.
+      // CardTrack was renamed CardEye.
       {
         source: "/products/cardtrack",
-        destination: "/products",
-        permanent: false,
-      },
-      {
-        source: "/products/cardeye",
-        destination: "/products",
-        permanent: false,
+        destination: "/products/cardeye",
+        permanent: true,
       },
     ];
   },
