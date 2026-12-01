@@ -33,7 +33,7 @@ export default function Products() {
       <section>
         <div className="head-row">
           <h2>Everything, in one place</h2>
-          <Scribble>one of these is a secret</Scribble>
+          <Scribble>one of these is just for fun</Scribble>
         </div>
         <ProductGrid />
       </section>

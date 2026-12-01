@@ -25,6 +25,8 @@ export const site = {
     "Jotr",
     "CardEye",
     "credit card due date tracker",
+    "Neversent",
+    "prank chat screenshot maker",
     "quick notes for Windows",
     "Windows diagnostics",
     "file transfer without account",
@@ -272,6 +274,55 @@ export const products: Product[] = [
       },
     ],
     links: [{ label: "Product site", href: "https://cardeye.pflabs.in" }],
+  },
+  {
+    slug: "neversent",
+    name: "Neversent",
+    logo: "/products/neversent.svg",
+    tagline: "Chats that never happened.",
+    summary:
+      "Make WhatsApp-style chat screenshots for pranks between friends. Write both sides, change the details and download a PNG.",
+    platforms: ["Web"],
+    status: "just for fun",
+    url: "https://neversent.pflabs.in",
+    source: "https://github.com/Probably-Fine-Labs/neversent",
+    cta: {
+      label: "Make a chat",
+      href: "https://neversent.pflabs.in/create",
+    },
+    highlights: ["iPhone, Android, iPad, Web", "Full-size PNGs", "No sign-up"],
+    features: [
+      {
+        title: "Four kinds of screen",
+        body: "iPhone, Android, iPad and WhatsApp Web, in light or dark mode.",
+      },
+      {
+        title: "Every kind of message",
+        body: "Text, photos, stickers, voice messages, calls and deleted messages, with replies, reactions and ticks.",
+      },
+      {
+        title: "Change the details",
+        body: "One-to-one or group chats, automatic message times, status bar, wallpaper and bubble colours.",
+      },
+      {
+        title: "Full-size PNGs",
+        body: "Download or copy one screen, or save the whole chat as one tall image.",
+      },
+      {
+        title: "Stays in your browser",
+        body: "Drafts, photos and screenshots are never uploaded. No accounts, analytics or ads.",
+      },
+      {
+        title: "Keep it between friends",
+        body: 'Let them in on the joke soon after. Never use it to impersonate, harass or scam anyone, or as proof. Posting publicly? Turn on the "fake chat" stamp. Not affiliated with WhatsApp or Meta.',
+      },
+    ],
+    links: [
+      {
+        label: "Source on GitHub",
+        href: "https://github.com/Probably-Fine-Labs/neversent",
+      },
+    ],
   },
 ];
 
