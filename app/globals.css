@@ -1697,3 +1697,8 @@ section.media-versions {
 /* Header tiles chosen in the browser fade in instead of popping */
 .tile-in { animation: tile-in .4s ease both; }
 @keyframes tile-in { from { opacity: 0; } }
+
+/* Handwritten aside in the hero line */
+.wink { font-family: var(--font-hand), cursive; font-size: 1.15em; color: var(--ink); white-space: nowrap; display: inline-block; transform: rotate(-4deg); }
+/* Even out the hero line breaks so the last word (and the wink) aren't left alone */
+.desk-center .lede { text-wrap: balance; }

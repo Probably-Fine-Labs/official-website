@@ -66,7 +66,8 @@ export default function LabDesk() {
           </h1>
           <p className="lede">
             We build focused apps for everyday annoyances. Some are shipped.
-            Some are still on the desk.
+            Some are still on the desk. And some are just for fun.{" "}
+            <span className="wink">wink, wink</span>
           </p>
           <div className="ctas">
             <Link className="btn primary" href="/about">
