@@ -288,7 +288,7 @@ export const products: Product[] = [
     source: "https://github.com/Probably-Fine-Labs/neversent",
     cta: {
       label: "Make a chat",
-      href: "https://neversent.pflabs.in/create",
+      href: "https://neversent.pflabs.in",
     },
     highlights: ["iPhone, Android, iPad, Web", "Full-size PNGs", "No sign-up"],
     features: [
