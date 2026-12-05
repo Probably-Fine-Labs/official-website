@@ -117,7 +117,7 @@ export const products: Product[] = [
       "Move files between devices with a six-digit code. No account, nothing to install on the web, files deleted after transfer.",
     platforms: ["Web", "Windows", "Android"],
     status: "stable",
-    url: "https://filedrop.imanandhu.in",
+    url: "https://filedrop.pflabs.in",
     highlights: ["No sign-up", "Cross-platform", "Auto-delete"],
     features: [
       {
@@ -143,8 +143,8 @@ export const products: Product[] = [
         href: "https://apps.microsoft.com/detail/9p1wqhjj8hkc?cid=DevShareMCLPCS",
       },
       {
-        label: "Android APK",
-        href: "https://music-files.imanandhu.in/filedropmobile/FileDrop-1.2.2.apk",
+        label: "Playstore Link",
+        href: "https://play.google.com/store/apps/details?id=com.probablyfinelabs.filedrop",
       },
     ],
   },
