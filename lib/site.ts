@@ -365,6 +365,19 @@ export const people: Person[] = [
     location: "Kerala, India",
     links: [{ label: "GitHub", href: "https://github.com/dev-akshai-jayaraj" }],
   },
+  {
+    name: "Amalraj A",
+    look: {
+      body: "Shirt",
+      face: "SmileTeeth",
+      hair: "ShortVolumed",
+      facialHair: "FullMedium",
+      accessory: "None",
+    },
+    role: "Product Feedback, Testing & Outreach",
+    bio: "Brings new product ideas, tests our apps, and helps refine them with feedback. Shares what we build with people who could use it.",
+    links: [{ label: "GitHub", href: "https://github.com/Amalrajambali" }],
+  },
 ];
 
 export const principles = [

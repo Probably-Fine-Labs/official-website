@@ -104,7 +104,7 @@ export default function About() {
         <div className="label mono">{"people"}</div>
         <div className="head-row">
           <h2>The humans behind it</h2>
-          <Scribble>a team of two now. still room on the desk</Scribble>
+          <Scribble>a team of {people.length} now. still room on the desk</Scribble>
         </div>
         <div className="people">
           {people.map((p) => (
