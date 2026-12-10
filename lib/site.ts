@@ -197,10 +197,12 @@ export const products: Product[] = [
     summary:
       "The tiny Windows notepad that pops up with one shortcut, takes your thought, and gets out of the way.",
     platforms: ["Windows 10 & 11"],
-    status: "coming soon",
-    stage: "coming soon",
+    status: "live",
     url: "https://jotr.pflabs.in",
-    cta: { label: "See Jotr", href: "https://jotr.pflabs.in" },
+    cta: {
+      label: "Download from Microsoft Store",
+      href: "https://apps.microsoft.com/detail/9p2x8g0fxx8v?hl=en-GB&gl=IN",
+    },
     highlights: ["Alt + X to capture", "Tags & search", "Offline, no account"],
     features: [
       {
@@ -228,7 +230,7 @@ export const products: Product[] = [
         body: "No account, no sign-in, no cloud. Notes live on your own drive, with backups built in.",
       },
     ],
-    links: [],
+    links: [{ label: "Product site", href: "https://jotr.pflabs.in" }],
   },
   {
     slug: "cardeye",
