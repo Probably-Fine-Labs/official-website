@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Avatar from "@/components/Avatar";
 import JsonLd, { peopleLd } from "@/components/JsonLd";
 import { Note, PageBoard, Polaroid, Scribble } from "@/components/Desk";
 import LogoMark from "@/components/LogoMark";
 import { pageMeta } from "@/lib/seo";
-import { socialIcons, ArrowRight, PinIcon } from "@/components/Icons";
+import { socialIcons, PinIcon } from "@/components/Icons";
 import { CtaBand } from "@/components/SiteChrome";
 import { people, principles, site } from "@/lib/site";
 
@@ -142,22 +141,6 @@ export default function About() {
               </div>
             </article>
           ))}
-          <article className="card soon person">
-            <div className="avatar avatar-empty" aria-hidden>
-              <span>your photo here</span>
-            </div>
-            <span className="label mono">{"hiring, eventually"}</span>
-            <h3>
-              More people coming soon <span className="cursor" />
-            </h3>
-            <p>
-              Want to build small, sharp tools with us? Say hello and tell us
-              what you&apos;d make.
-            </p>
-            <Link className="btn ghost sm" href="/contact?topic=join">
-              Get in touch <ArrowRight />
-            </Link>
-          </article>
         </div>
       </section>
 

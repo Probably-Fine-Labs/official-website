@@ -10,6 +10,7 @@ import { ArrowRight, ArrowUpRight } from "./Icons";
 
 const links = [
   { href: "/products", label: "Products" },
+  { href: "/partnerships", label: "Partnerships" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
@@ -68,6 +69,7 @@ export function Footer() {
         </div>
         <nav aria-label="Footer">
           <Link href="/products">Products</Link>
+          <Link href="/partnerships">Partnerships</Link>
           <Link href="/about">About</Link>
           <Link href="/contact">Contact</Link>
           <a href={site.youtube} target="_blank" rel="noopener noreferrer">
